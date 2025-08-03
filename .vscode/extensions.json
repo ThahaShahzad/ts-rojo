@@ -1,0 +1,11 @@
+{
+	"recommendations": [
+		"roblox-ts.vscode-roblox-ts",
+		"dbaeumer.vscode-eslint",
+		"esbenp.prettier-vscode",
+		"yoavbls.pretty-ts-errors",
+		"filiptibell.roblox-ui",
+		"evaera.vscode-rojo",
+		"tamj0rd2.ts-quickfixes-extension"
+	]
+}
